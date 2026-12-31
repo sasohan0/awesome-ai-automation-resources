@@ -25,6 +25,7 @@ A curated list of **production-grade** tools, frameworks, and libraries for buil
 * **[n8n](https://n8n.io/)** - The absolute best for workflow automation. Fair-code, self-hostable, and handles complex logic better than Zapier.
 * **[Flowise](https://flowiseai.com/)** - specific drag-and-drop tool for building LLM apps (Chatbots, RAG). Great for quick prototyping.
 * **[LangFlow](https://github.com/logspace-ai/langflow)** - A UI for LangChain, allowing you to visualize complex Python agent logic.
+* **[NeoMundi community node for n8n](https://github.com/neomundi-io/n8n-nodes-neomundi)** - Checks model token usage locally inside n8n workflows and can optionally submit a measurement.
 
 ## 🐍 Agent Frameworks (Pro-Code)
 *Python libraries for building custom, high-complexity agents.*
